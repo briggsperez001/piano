@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <divclass="navigation>
+        <a href="index.html">HOME</a>
+        <a href="contact.html">CONTACT US</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="product.html">PRODUCT</a>
+    </div>
+    <h1>About Us</h1>
+     <p>Welcome to our home page. Here you can find information about our products, services, and company values. We are dedicated to providing the best musical instruments and customer service.</p>
+    <p>Feel free to explore our website and learn more about what we offer. If you have any questions, don't hesitate to contact us through the contact page.</p>
+    <p>Thank you for visiting our site, and we hope you find what you're looking for!</p>
+    
+    </p>
+</body>
+</html>
